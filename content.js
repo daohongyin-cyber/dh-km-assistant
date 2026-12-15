@@ -1,5 +1,5 @@
 window.DHKM_CONTENT = {
-  "updatedAt": "2026-12-14T14:14:44.154Z",
+  "updatedAt": "2026-12-15T19:34:53.188Z",
   "views": {
     "latest": {
       "kicker": "实时更新",
@@ -78,14 +78,36 @@ window.DHKM_CONTENT = {
     "policy": [
       {
         "category": "政策新规",
-        "time": "12/14 22:14",
+        "time": "12/16 03:34",
         "location": "国家版权局",
         "title": "通知公告。",
         "summary": "通知公告",
         "content": "通知公告",
         "source": "国家版权局",
         "url": "https://www.ncac.gov.cn/",
-        "publishedAt": "2026-12-14T14:14:43.941Z"
+        "publishedAt": "2026-12-15T19:34:53.007Z"
+      },
+      {
+        "category": "政策新规",
+        "time": "12/15 08:00",
+        "location": "全国",
+        "title": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复。",
+        "summary": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
+        "content": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
+        "source": "中国政府网",
+        "url": "https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
+        "publishedAt": "2026-12-15T00:00:00.000Z"
+      },
+      {
+        "category": "政策新规",
+        "time": "12/15 08:00",
+        "location": "全国",
+        "title": "生产安全事故隐患排查治理条例。",
+        "summary": "生产安全事故隐患排查治理条例",
+        "content": "生产安全事故隐患排查治理条例",
+        "source": "中国政府网",
+        "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
+        "publishedAt": "2026-12-15T00:00:00.000Z"
       },
       {
         "category": "政策新规",
@@ -174,28 +196,6 @@ window.DHKM_CONTENT = {
         "source": "中国政府网",
         "url": "https://www.gov.cn/zhengce/content/202611/content_7085101.htm",
         "publishedAt": "2026-11-05T00:00:00.000Z"
-      },
-      {
-        "category": "政策新规",
-        "time": "10/26 08:00",
-        "location": "全国",
-        "title": "事业单位登记管理条例。",
-        "summary": "事业单位登记管理条例",
-        "content": "事业单位登记管理条例",
-        "source": "中国政府网",
-        "url": "https://www.gov.cn/zhengce/content/202610/content_7084279.htm",
-        "publishedAt": "2026-10-26T00:00:00.000Z"
-      },
-      {
-        "category": "政策新规",
-        "time": "10/23 08:00",
-        "location": "全国",
-        "title": "国务院办公厅关于适应人工智能技术发展助力构建就业友好型发展方式的意见。",
-        "summary": "国务院办公厅关于适应人工智能技术发展助力构建就业友好型发展方式的意见",
-        "content": "国务院办公厅关于适应人工智能技术发展助力构建就业友好型发展方式的意见",
-        "source": "中国政府网",
-        "url": "https://www.gov.cn/zhengce/content/202610/content_7084107.htm",
-        "publishedAt": "2026-10-23T00:00:00.000Z"
       },
       {
         "category": "版权保护",
@@ -300,36 +300,36 @@ window.DHKM_CONTENT = {
     "industry": [
       {
         "category": "行业动向",
-        "time": "12/14 22:14",
+        "time": "12/16 03:34",
         "location": "国家版权局",
         "title": "通知公告。",
         "summary": "通知公告",
         "content": "通知公告",
         "source": "国家版权局",
         "url": "https://www.ncac.gov.cn/",
-        "publishedAt": "2026-12-14T14:14:43.941Z"
+        "publishedAt": "2026-12-15T19:34:53.007Z"
       },
       {
         "category": "行业动向",
-        "time": "12/14 21:51",
-        "location": "杭州",
-        "title": "杭州工业智能创新生态基地成立。",
-        "summary": "中新网杭州12月14日电 (钱晨菲 谭西涵)14日，智谱阿尔法AI开源生态社区开放暨杭州工业智能创新生态基地揭牌活动在杭州市上城区凤起·上城智荟人工智能产业园举行，旨在通过开…",
-        "content": "中新网杭州12月14日电 (钱晨菲 谭西涵)14日，智谱阿尔法AI开源生态社区开放暨杭州工业智能创新生态基地揭牌活动在杭州市上城区凤起·上城智荟人工智能产业园举行，旨在通过开源生态与产业基地双轮驱动，加速人工智能技术成果向真实场景转化。",
+        "time": "12/15 22:36",
+        "location": "北京",
+        "title": "HAIC2026在京举行 展示光合AI计算全栈解决方案。",
+        "summary": "中新网北京12月15日电 (记者 刘亮)15日，由国家先进计算产业创新中心指导的光合组织2026人工智能创新大会(HAIC2026)在北京国家会议中心举行。大会重点展示光合A…",
+        "content": "中新网北京12月15日电 (记者 刘亮)15日，由国家先进计算产业创新中心指导的光合组织2026人工智能创新大会(HAIC2026)在北京国家会议中心举行。大会重点展示光合AI计算全栈解决方案及生态伙伴创新成果。",
         "source": "中新网财经",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748652.shtml",
-        "publishedAt": "2026-12-14T13:51:30.000Z"
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749376.shtml",
+        "publishedAt": "2026-12-15T14:36:35.000Z"
       },
       {
         "category": "行业动向",
-        "time": "10/23 08:00",
-        "location": "全国",
-        "title": "国务院办公厅关于适应人工智能技术发展助力构建就业友好型发展方式的意见。",
-        "summary": "国务院办公厅关于适应人工智能技术发展助力构建就业友好型发展方式的意见",
-        "content": "国务院办公厅关于适应人工智能技术发展助力构建就业友好型发展方式的意见",
-        "source": "中国政府网",
-        "url": "https://www.gov.cn/zhengce/content/202610/content_7084107.htm",
-        "publishedAt": "2026-10-23T00:00:00.000Z"
+        "time": "12/15 21:03",
+        "location": "",
+        "title": "我国加速推进人工智能赋能科学研究。",
+        "summary": "央视网消息(新闻联播)：当前，人工智能前沿技术的快速突破正加速其在科研各领域的深度应用。我国持续强化顶层部署、统筹研发力量、拓展科研场景，助力人工智能改变科研范式，为科学研究…",
+        "content": "央视网消息(新闻联播)：当前，人工智能前沿技术的快速突破正加速其在科研各领域的深度应用。我国持续强化顶层部署、统筹研发力量、拓展科研场景，助力人工智能改变科研范式，为科学研究注入新动能。",
+        "source": "中新网国内",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749311.shtml",
+        "publishedAt": "2026-12-15T13:03:24.000Z"
       },
       {
         "category": "平台入口",
