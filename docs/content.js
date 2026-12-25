@@ -1,5 +1,5 @@
 window.DHKM_CONTENT = {
-  "updatedAt": "2026-12-24T06:12:04.250Z",
+  "updatedAt": "2026-12-25T06:09:13.668Z",
   "views": {
     "latest": {
       "kicker": "实时更新",
@@ -76,6 +76,28 @@ window.DHKM_CONTENT = {
       }
     ],
     "policy": [
+      {
+        "category": "政策新规",
+        "time": "12/25 14:09",
+        "location": "国家版权局",
+        "title": "通知公告。",
+        "summary": "通知公告",
+        "content": "通知公告",
+        "source": "国家版权局",
+        "url": "https://www.ncac.gov.cn/",
+        "publishedAt": "2026-12-25T06:09:13.507Z"
+      },
+      {
+        "category": "政策新规",
+        "time": "12/24 08:00",
+        "location": "全国",
+        "title": "中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》。",
+        "summary": "中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》",
+        "content": "中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》",
+        "source": "中国政府网",
+        "url": "https://www.gov.cn/zhengce/202612/content_7089648.htm",
+        "publishedAt": "2026-12-24T00:00:00.000Z"
+      },
       {
         "category": "政策新规",
         "time": "12/23 08:00",
@@ -273,63 +295,19 @@ window.DHKM_CONTENT = {
         "source": "中新网财经",
         "url": "https://www.chinanews.com.cn/cj/2026/03-24/10592181.shtml",
         "publishedAt": "2026-03-24T14:03:46+00:00"
-      },
-      {
-        "category": "政策新规",
-        "time": "03/22 08:00",
-        "location": "全国",
-        "title": "中共中央办公厅 国务院办公厅印发《国有企业领导人员廉洁从业规定》。",
-        "summary": "围绕国企领导人员廉洁从业的最新规定已经印发，后续重点看执行与配套细则。",
-        "content": "这类政策信息的核心不是标题本身，而是落地后的适用范围、实施强度和后续是否有更多细则同步出台。",
-        "source": "中国政府网",
-        "url": "https://www.gov.cn/zhengce/202603/content_7063468.htm",
-        "publishedAt": "2026-03-22T00:00:00+00:00"
-      },
-      {
-        "category": "版权动态",
-        "time": "03/20 08:00",
-        "location": "北京",
-        "title": "推进使用正版软件工作部际联席会议第十五次全体会议在京召开。",
-        "summary": "正版软件推进会议召开，反映版权治理和规范化使用软件的持续强化。",
-        "content": "这类信息会影响到软件采购、内容生产和版权治理方向，对创作行业和企业合规都有现实意义。",
-        "source": "国家版权局",
-        "url": "https://www.ncac.gov.cn/xxfb/ywxx/202603/t20260320_964877.html",
-        "publishedAt": "2026-03-20T00:00:00+00:00"
       }
     ],
     "industry": [
       {
         "category": "行业动向",
-        "time": "12/24 13:59",
-        "location": "",
-        "title": "AI味儿，到底是什么味儿？。",
-        "summary": "空话套话缺情感招人烦 过度依赖带来的“思考外包”令人忧",
-        "content": "空话套话缺情感招人烦 过度依赖带来的“思考外包”令人忧",
-        "source": "中新网社会",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754051.shtml",
-        "publishedAt": "2026-12-24T05:59:36.000Z"
-      },
-      {
-        "category": "行业动向",
-        "time": "12/24 13:54",
-        "location": "",
-        "title": "用AI写总结，是偷懒还是提效？。",
-        "summary": "年终写总结AI成“标配” 去“AI味儿”却又成新工序",
-        "content": "年终写总结AI成“标配” 去“AI味儿”却又成新工序",
-        "source": "中新网财经",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754050.shtml",
-        "publishedAt": "2026-12-24T05:54:06.000Z"
-      },
-      {
-        "category": "行业动向",
-        "time": "12/24 11:39",
-        "location": "",
-        "title": "A股午评：超2600只个股飘红，沪指微跌，深指、创业板指收涨。",
-        "summary": "A股午评：超2600只个股飘红，沪指微跌，深指、创业板指收涨；AI、人形机器人概念股爆发，汽车大涨；通信设备冲高回落，煤炭、白酒下跌",
-        "content": "A股午评：超2600只个股飘红，沪指微跌，深指、创业板指收涨；AI、人形机器人概念股爆发，汽车大涨；通信设备冲高回落，煤炭、白酒下跌",
-        "source": "中新网财经",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754017.shtml",
-        "publishedAt": "2026-12-24T03:39:39.000Z"
+        "time": "12/25 14:09",
+        "location": "国家版权局",
+        "title": "通知公告。",
+        "summary": "通知公告",
+        "content": "通知公告",
+        "source": "国家版权局",
+        "url": "https://www.ncac.gov.cn/",
+        "publishedAt": "2026-12-25T06:09:13.507Z"
       },
       {
         "category": "平台入口",
