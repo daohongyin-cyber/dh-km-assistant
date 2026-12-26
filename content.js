@@ -1,5 +1,5 @@
 window.DHKM_CONTENT = {
-  "updatedAt": "2026-12-25T06:09:13.668Z",
+  "updatedAt": "2026-12-26T05:58:48.864Z",
   "views": {
     "latest": {
       "kicker": "实时更新",
@@ -78,14 +78,14 @@ window.DHKM_CONTENT = {
     "policy": [
       {
         "category": "政策新规",
-        "time": "12/25 14:09",
+        "time": "12/26 13:58",
         "location": "国家版权局",
         "title": "通知公告。",
         "summary": "通知公告",
         "content": "通知公告",
         "source": "国家版权局",
         "url": "https://www.ncac.gov.cn/",
-        "publishedAt": "2026-12-25T06:09:13.507Z"
+        "publishedAt": "2026-12-26T05:58:48.744Z"
       },
       {
         "category": "政策新规",
@@ -300,14 +300,25 @@ window.DHKM_CONTENT = {
     "industry": [
       {
         "category": "行业动向",
-        "time": "12/25 14:09",
+        "time": "12/26 13:58",
         "location": "国家版权局",
         "title": "通知公告。",
         "summary": "通知公告",
         "content": "通知公告",
         "source": "国家版权局",
         "url": "https://www.ncac.gov.cn/",
-        "publishedAt": "2026-12-25T06:09:13.507Z"
+        "publishedAt": "2026-12-26T05:58:48.744Z"
+      },
+      {
+        "category": "行业动向",
+        "time": "12/26 13:04",
+        "location": "北京",
+        "title": "数智化改造持续推进 AI如何赋能物业行业转型升级。",
+        "summary": "中新网北京12月26日电 随着国家深入实施“人工智能+”行动，推动人工智能与生活服务等领域深度融合，商业设施数智化改造持续推进。与此同时，传统物业巡检在点位覆盖、异常发现时效…",
+        "content": "中新网北京12月26日电 随着国家深入实施“人工智能+”行动，推动人工智能与生活服务等领域深度融合，商业设施数智化改造持续推进。与此同时，传统物业巡检在点位覆盖、异常发现时效等方面仍面临挑战。如何借助人工智能技术提升巡检效率、强化风险预警、优化管理资源配置，正成为物业行业探索转型升级的重要方向。",
+        "source": "中新网财经",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755185.shtml",
+        "publishedAt": "2026-12-26T05:04:40.000Z"
       },
       {
         "category": "平台入口",
