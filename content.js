@@ -1,5 +1,5 @@
 window.DHKM_CONTENT = {
-  "updatedAt": "2027-01-01T07:00:16.726Z",
+  "updatedAt": "2027-01-02T06:29:58.432Z",
   "views": {
     "latest": {
       "kicker": "实时更新",
@@ -78,14 +78,14 @@ window.DHKM_CONTENT = {
     "policy": [
       {
         "category": "政策新规",
-        "time": "01/01 15:00",
+        "time": "01/02 14:29",
         "location": "国家版权局",
         "title": "通知公告。",
         "summary": "通知公告",
         "content": "通知公告",
         "source": "国家版权局",
         "url": "https://www.ncac.gov.cn/",
-        "publishedAt": "2027-01-01T07:00:16.554Z"
+        "publishedAt": "2027-01-02T06:29:58.276Z"
       },
       {
         "category": "政策新规",
@@ -300,14 +300,25 @@ window.DHKM_CONTENT = {
     "industry": [
       {
         "category": "行业动向",
-        "time": "01/01 15:00",
+        "time": "01/02 14:29",
         "location": "国家版权局",
         "title": "通知公告。",
         "summary": "通知公告",
         "content": "通知公告",
         "source": "国家版权局",
         "url": "https://www.ncac.gov.cn/",
-        "publishedAt": "2027-01-01T07:00:16.554Z"
+        "publishedAt": "2027-01-02T06:29:58.276Z"
+      },
+      {
+        "category": "行业动向",
+        "time": "01/01 21:28",
+        "location": "",
+        "title": "云南算力聚合平台上线 助力AI产业发展。",
+        "summary": "中新网昆明1月1日电 (李茜茜 姚鸿杰)云南省昆明市五华区委宣传部1日消息，“算聚五华·词联万千”云枢算力聚合平台暨词元超市上线仪式于2026年12月31日在云南五华跨境数字…",
+        "content": "中新网昆明1月1日电 (李茜茜 姚鸿杰)云南省昆明市五华区委宣传部1日消息，“算聚五华·词联万千”云枢算力聚合平台暨词元超市上线仪式于2026年12月31日在云南五华跨境数字产业园举行。该平台的正式投用，标志着五华区集约算力供给体系建设取得阶段性成果，也意味着云南省面向南亚东南亚的算力服务、词元交易与创新应用示范建设迈入落地实施阶段。",
+        "source": "中新网财经",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758766.shtml",
+        "publishedAt": "2027-01-01T13:28:02.000Z"
       },
       {
         "category": "行业动向",
